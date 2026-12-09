@@ -6,7 +6,7 @@
  */
 
 // 1. Constants
-const TAX_RATE = 0.18; // 18% GST
+const TAX_RATE = 0.12; // 12% GST
 
 // Formats a number with 2 decimals and Indian digit grouping
 function formatMoney(value) {
